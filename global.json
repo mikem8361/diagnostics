@@ -8,7 +8,10 @@
     "runner": "Microsoft.Testing.Platform"
   },
   "tools": {
-    "dotnet": "10.0.114"
+    "dotnet": "10.0.114",
+    "vs": {
+      "version": "17.0"
+    }
   },
   "msbuild-sdks": {
     "Microsoft.Build.NoTargets": "3.7.0",
